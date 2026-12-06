@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy_bg_deep">#070917</color>
+    <color name="navy_bg_mid">#0D1129</color>
+    <color name="navy_surface">#121736</color>
+    <color name="navy_card">#161B3E</color>
+    <color name="navy_card_border">#283063</color>
+    <color name="navy_bottom_bar">#0E122C</color>
+</resources>

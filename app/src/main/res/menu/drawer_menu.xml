@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/drawer_home"
+            android:icon="@drawable/ic_home"
+            android:title="@string/nav_home" />
+        <item
+            android:id="@+id/drawer_add_habit"
+            android:icon="@drawable/ic_target_small"
+            android:title="@string/add_new_habit" />
+        <item
+            android:id="@+id/drawer_calendar"
+            android:icon="@drawable/ic_calendar"
+            android:title="@string/nav_calendar" />
+        <item
+            android:id="@+id/drawer_statistics"
+            android:icon="@drawable/ic_stats"
+            android:title="Statistics" />
+        <item
+            android:id="@+id/drawer_habit_details"
+            android:icon="@drawable/ic_dumbbell"
+            android:title="@string/habit_details" />
+        <item
+            android:id="@+id/drawer_profile"
+            android:icon="@drawable/ic_avatar_user"
+            android:title="@string/nav_profile" />
+        <item
+            android:id="@+id/drawer_settings"
+            android:icon="@drawable/ic_settings"
+            android:title="@string/nav_settings" />
+        <item
+            android:id="@+id/drawer_about"
+            android:icon="@drawable/ic_info"
+            android:title="@string/nav_about" />
+    </group>
+    <item android:title="Account">
+        <menu>
+            <item
+                android:id="@+id/drawer_logout"
+                android:icon="@drawable/ic_logout"
+                android:title="@string/nav_logout" />
+        </menu>
+    </item>
+</menu>

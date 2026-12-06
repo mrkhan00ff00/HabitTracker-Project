@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">24dp</dimen>
+    <dimen name="card_radius">20dp</dimen>
+    <dimen name="button_radius">28dp</dimen>
+    <dimen name="button_height">50dp</dimen>
+    <dimen name="bottom_nav_height">64dp</dimen>
+    <dimen name="header_title_size">22sp</dimen>
+    <dimen name="stat_number_size">20sp</dimen>
+    <dimen name="habit_pager_height">300dp</dimen>
+    <dimen name="progress_ring_size">156dp</dimen>
+    <dimen name="splash_target_size">150dp</dimen>
+    <dimen name="add_habit_hero_size">120dp</dimen>
+    <dimen name="wave_header_height">150dp</dimen>
+    <dimen name="calendar_day_height">42dp</dimen>
+</resources>

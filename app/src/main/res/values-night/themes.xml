@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HabitTracker" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_primary</item>
+        <item name="colorPrimaryVariant">@color/purple_deep</item>
+        <item name="colorOnPrimary">@color/text_white</item>
+        <item name="colorSecondary">@color/cyan_accent</item>
+        <item name="colorOnSecondary">@color/navy_bg_deep</item>
+        <item name="android:statusBarColor">@color/navy_bg_deep</item>
+        <item name="android:navigationBarColor">@color/navy_bottom_bar</item>
+        <item name="android:windowBackground">@color/navy_bg_deep</item>
+    </style>
+</resources>

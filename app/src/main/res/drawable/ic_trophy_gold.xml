@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="80"
+    android:viewportHeight="80">
+    <!-- Trophy Cup -->
+    <path
+        android:fillColor="#FACC15"
+        android:pathData="M22,16 L58,16 L54,38 C52,47 46,52 40,52 C34,52 28,47 26,38 Z" />
+    <!-- Left Handle -->
+    <path
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="4"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M23,20 C12,20 12,36 25,36" />
+    <!-- Right Handle -->
+    <path
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="4"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M57,20 C68,20 68,36 55,36" />
+    <!-- Stem & Base -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M36,51 L44,51 L44,61 L36,61 Z" />
+    <path
+        android:fillColor="#D97706"
+        android:pathData="M26,61 L54,61 L56,68 L24,68 Z" />
+    <!-- Highlight -->
+    <path
+        android:fillColor="#FEF08A"
+        android:pathData="M29,21 L34,21 L32,40 L28,38 Z" />
+    <!-- Sparkles -->
+    <path
+        android:fillColor="#FDE047"
+        android:pathData="M14,48 L16,52 L20,54 L16,56 L14,60 L12,56 L8,54 L12,52 Z" />
+    <path
+        android:fillColor="#FDE047"
+        android:pathData="M64,12 L65.5,15 L69,16.5 L65.5,18 L64,21 L62.5,18 L59,16.5 L62.5,15 Z" />
+</vector>

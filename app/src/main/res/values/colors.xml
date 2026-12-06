@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Navy & Purple Palette matching approved UI showcase -->
+    <color name="navy_bg_deep">#0B0E21</color>
+    <color name="navy_bg_mid">#111633</color>
+    <color name="navy_surface">#161B3D</color>
+    <color name="navy_card">#1A2047</color>
+    <color name="navy_card_border">#2B336B</color>
+    <color name="navy_bottom_bar">#121636</color>
+    <color name="navy_input_bg">#181E42</color>
+
+    <!-- Electric Blue & Purple Gradients -->
+    <color name="purple_primary">#7C3AED</color>
+    <color name="purple_deep">#4C2BD9</color>
+    <color name="purple_light">#8B5CF6</color>
+    <color name="purple_glow">#A78BFA</color>
+    <color name="blue_electric">#3B82F6</color>
+    <color name="indigo_wave">#2D1E6B</color>
+
+    <!-- Cyan / Turquoise / Green Progress Accents -->
+    <color name="cyan_accent">#2DD4BF</color>
+    <color name="turquoise_ring">#10B981</color>
+    <color name="mint_progress">#34D399</color>
+    <color name="green_completed">#22C55E</color>
+    <color name="sky_cyan">#38BDF8</color>
+
+    <!-- Status & Category Accents -->
+    <color name="amber_missed">#F59E0B</color>
+    <color name="red_missed">#EF4444</color>
+    <color name="coral_bar">#FB7185</color>
+    <color name="peach_bar">#FBBF24</color>
+    <color name="pink_logout">#C84B6B</color>
+    <color name="pink_logout_pressed">#B03B59</color>
+    <color name="gold_trophy">#FACC15</color>
+
+    <!-- Typography -->
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_secondary">#9CA3C7</color>
+    <color name="text_muted">#6E769E</color>
+    <color name="divider_dark">#272E59</color>
+</resources>

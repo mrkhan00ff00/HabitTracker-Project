@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="140dp"
+    android:viewportWidth="140"
+    android:viewportHeight="140">
+    <!-- Outer glow ring -->
+    <path
+        android:fillColor="#337C3AED"
+        android:pathData="M70,12 A58,58 0 1,1 69.9,12 Z" />
+    <!-- Outer purple ring -->
+    <path
+        android:fillColor="#6D28D9"
+        android:pathData="M70,22 A48,48 0 1,1 69.9,22 Z" />
+    <!-- White ring -->
+    <path
+        android:fillColor="#EEF2FF"
+        android:pathData="M70,33 A37,37 0 1,1 69.9,33 Z" />
+    <!-- Inner purple ring -->
+    <path
+        android:fillColor="#7C3AED"
+        android:pathData="M70,44 A26,26 0 1,1 69.9,44 Z" />
+    <!-- Inner white ring -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,54 A16,16 0 1,1 69.9,54 Z" />
+    <!-- Bullseye cyan/purple center -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M70,62 A8,8 0 1,1 69.9,62 Z" />
+    <!-- Arrow shaft hitting bullseye -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M70,70 L114,26" />
+    <!-- Arrow feathers -->
+    <path
+        android:fillColor="#2DD4BF"
+        android:pathData="M104,24 L118,22 L112,34 Z" />
+    <path
+        android:fillColor="#8B5CF6"
+        android:pathData="M108,32 L120,30 L114,42 Z" />
+    <!-- Sparkles -->
+    <path
+        android:fillColor="#FACC15"
+        android:pathData="M24,42 L26,48 L32,50 L26,52 L24,58 L22,52 L16,50 L22,48 Z" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M116,86 L118,90 L122,92 L118,94 L116,98 L114,94 L110,92 L114,90 Z" />
+</vector>
